@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Guide complet sur la loi d'attraction avec vidéos, exercices et section témoignages interactifs.">
+<title>Guide Loi d’Attraction</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+
+body {
+    font-family: Arial, sans-serif;
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.7;
+}
+
+nav {
+    background:#111;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a {
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+    font-size:0.9em;
+}
+nav a:hover { color:#4facfe; }
+
+header {
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+section {
+    max-width:900px;
+    margin:40px auto;
+    padding:40px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.05);
+}
+
+h2 { margin-bottom:20px; color:#4facfe; }
+h3 { margin-top:20px; }
+
+.video-container {
+    position:relative;
+    padding-bottom:56.25%;
+    height:0;
+    margin-bottom:25px;
+}
+.video-container iframe {
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:10px;
+}
+
+.exercice {
+    background:#eaf6ff;
+    padding:20px;
+    margin:20px 0;
+    border-left:5px solid #4facfe;
+    border-radius:8px;
+}
+
+.temoignage {
+    background:#f9f9f9;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+form {
+    background:#eaf6ff;
+    padding:20px;
+    border-radius:10px;
+}
+form input, form textarea {
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+form button {
+    background:#4facfe;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:25px;
+    cursor:pointer;
+    transition:0.3s;
+}
+form button:hover { background:#008cff; }
+
+footer {
+    text-align:center;
+    padding:40px;
+    font-size:0.9em;
+    color:#777;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#definition">Définition</a>
+<a href="#application">Exercices</a>
+<a href="#videos">Vidéos</a>
+<a href="#temoignages">Témoignages</a>
+<a href="#partage">Partager</a>
+<a href="#faq">FAQ</a>
+</nav>
+
+<header>
+<h1>🌟 Guide Complet sur la Loi d’Attraction 🌟</h1>
+<p>Comprendre, appliquer et partager vos expériences pour grandir.</p>
+</header>
+
+<section id="definition">
+<h2>Qu’est-ce que la Loi d’Attraction ?</h2>
+<p>La loi d’attraction est un concept selon lequel nos pensées et émotions influencent nos expériences. L’idée : “le semblable attire le semblable”.</p>
+<p>Elle peut être comprise aussi comme un mécanisme psychologique d’attention et motivation : ce sur quoi on se concentre, on le remarque plus dans la vie quotidienne.</p>
+</section>
+
+<section id="application">
+<h2>Exercices pour appliquer la Loi d’Attraction</h2>
+<div class="exercice">
+<h3>1. Clarifier ses objectifs</h3>
+<p>Définissez précisément ce que vous souhaitez atteindre ou améliorer.</p>
+</div>
+<div class="exercice">
+<h3>2. Visualisation</h3>
+<p>Imaginez vos objectifs atteints en détail pour renforcer confiance et motivation.</p>
+</div>
+<div class="exercice">
+<h3>3. Action quotidienne</h3>
+<p>Faites chaque jour une action concrète pour avancer vers vos objectifs.</p>
+</div>
+<div class="exercice">
+<h3>4. Persévérance</h3>
+<p>Acceptez les obstacles comme partie du processus d’apprentissage.</p>
+</div>
+</section>
+
+<section id="videos">
+<h2>Vidéos Gratuites</h2>
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/r8rw0IvksFk" title="Introduction loi attraction" allowfullscreen></iframe>
+</div>
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/wJWgl1sdbGU" title="Explication vibration" allowfullscreen></iframe>
+</div>
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/vA_O--24TWQ" title="Comprendre la visualisation" allowfullscreen></iframe>
+</div>
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/1E0uGqF5y5E" title="Développement personnel" allowfullscreen></iframe>
+</div>
+</section>
+
+<section id="temoignages">
+<h2>Témoignages</h2>
+<div class="temoignage">
+<p>"Ces exercices m'ont aidé à mieux gérer mes émotions." — Claire</p>
+</div>
+<div class="temoignage">
+<p>"Je visualise mes objectifs chaque jour et je me sens plus motivé." — Thomas</p>
+</div>
+</section>
+
+<section id="partage">
+<h2>Partage ton expérience</h2>
+<form action="https://formspree.io/f/moisaumureau" method="POST">
+<label>Nom :</label><br>
+<input type="text" name="name" required><br>
+<label>Témoignage :</label><br>
+<textarea name="message" rows="4" required></textarea><br>
+<button type="submit">Envoyer</button>
+</form>
+<p>Les témoignages envoyés arrivent directement dans ton email. Ton adresse reste cachée aux visiteurs.</p>
+</section>
+
+<section id="faq">
+<h2>FAQ</h2>
+<h3>Est-ce scientifique ?</h3>
+<p>Les effets psychologiques de la motivation et de la visualisation sont étudiés, mais l’idée d’une attraction énergétique universelle n’est pas validée scientifiquement.</p>
+<h3>Combien de temps pour voir un résultat ?</h3>
+<p>Les effets sur l’état d’esprit peuvent être rapides, mais les résultats concrets dépendent surtout des actions mises en place.</p>
+<h3>Est-ce une solution magique ?</h3>
+<p>Non. C’est un outil d’orientation mentale, pas une garantie automatique.</p>
+</section>
+
+<footer>
+© 2026 - Guide Loi d’Attraction
+</footer>
+
+</body>
+</html>
